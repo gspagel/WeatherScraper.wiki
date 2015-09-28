@@ -1,4 +1,3 @@
-# Hardware and Software Requirements
 ## Hardware
 Any computer that hosts and executes the WeatherScraper application must use Intel or AMD x86 processors.  Because the code has extremely low overhead, the minimum requirements for memory and CPU imposed by the operating system are sufficient.
 ## Software
