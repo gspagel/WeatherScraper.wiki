@@ -1,4 +1,3 @@
-# Configuration and Implementation
 ## Configuration
 The WeatherScraper application must be executed from the operating system console.  It relies on two pieces of information to function properly:
 
