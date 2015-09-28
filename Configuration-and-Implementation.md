@@ -31,5 +31,6 @@ The application makes the following assumptions regarding the information provid
 * The specified mail server accepts requests to send mail on the standard TCP port (25) and does not require authentication
 * The email address to which the application sends notifications is an individual address or a mailing list address; the command line only accepts one address
 * The Windows Application event log is writable by the user account under which the application is running
+
 ## Implementation
 The business requirements specify that the application must run at 10 minute intervals.  To meet this objective, you must create a scheduled task.  The procedure is beyond the scope of this document, but [details are available online](https://technet.microsoft.com/en-us/library/cc748993.aspx).
