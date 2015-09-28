@@ -1,5 +1,4 @@
-Functional Specification
-These functional specifications assume that the application is running on the correct operating system platform with the correct version of the Microsoft .NET Framework and that there are no networking restrictions that may impede the application's ability to retrieve or store data, or send email notifications.
+This functional specification assumes that the application is running on the correct operating system platform with the correct version of the Microsoft .NET Framework and that there are no networking restrictions that may impede the application's ability to retrieve or store data, or send email notifications.
 
 In all cases, if a user executes the application with valid email addresses and a server address, when the application encounters an error condition, it will send an email message to the specified recipient.  If a user executes the application without the source email address, target email address, and/or mail server, the application will continue to function but will not send notifications if errors occur during execution.  If the application is unable to send mail for any reason, the application will create an entry in the Windows Application event log.
 
